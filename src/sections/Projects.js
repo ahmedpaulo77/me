@@ -17,6 +17,46 @@ const content = {
 
 const projects = [
   {
+    title: 'Aqarak – Property & Rental SaaS',
+    desc: {
+      ar: 'منصة Full-Stack متكاملة لإدارة الأملاك والعقود وتحصيل الإيجارات، بـ3 بوابات (مدير / مالك / مستأجر)، توليد دفعات تلقائي، تذكير واتساب، وكشوف حساب PDF',
+      en: 'Full-stack property & rental management SaaS with Admin/Owner/Tenant portals, auto-generated rent schedules, WhatsApp reminders, and printable owner PDF statements',
+    },
+    tags: ['React', 'TypeScript', 'Node.js', 'Prisma', 'PostgreSQL'],
+    link: 'https://ahmedpaulo77.github.io/Aqarak/',
+    color: '#b85c38',
+  },
+  {
+    title: 'Lingua – English Learning Platform',
+    desc: {
+      ar: 'منصة تعليم إنجليزي خاصة بنظام اشتراكات: 5 مستويات متدرجة (A1–C1)، دروس مركزة 10 دقائق، تحكم كامل للمعلم، وجلسة لجهاز واحد بـ Node.js API',
+      en: 'Members-only English-learning platform — 5 graded levels (A1–C1), 10-minute lessons, teacher-controlled unlocks, and single-device JWT sessions via Node.js API',
+    },
+    tags: ['React', 'Node.js', 'REST API', 'JWT'],
+    link: 'https://english-course-882.pages.dev/',
+    color: '#0d9488',
+  },
+  {
+    title: 'HR Portal – HR Management SaaS',
+    desc: {
+      ar: 'نظام موارد بشرية متكامل بلوحات Admin وManager وEmployee: الإجازات، الحضور، الموافقات متعددة المستويات، ودعم كامل للـ RTL والوضع الداكن',
+      en: 'Full HR SaaS with Admin, Manager and Employee dashboards: leaves, attendance, multi-level approvals, RTL Arabic and dark mode backed by a Node.js API',
+    },
+    tags: ['React', 'Node.js', 'REST API', 'RTL'],
+    link: 'https://hr-web-7ie.pages.dev',
+    color: '#7c3aed',
+  },
+  {
+    title: 'Dar – Furniture Storefront & Configurator',
+    desc: {
+      ar: 'متجر أثاث تفصيل بمحرك تسعير مباشر (المقاس والقماش والأرجل)، رسم SVG ديناميكي بالأبعاد، وخطة تقسيط مع إرسال الطلب مباشرة على واتساب',
+      en: 'Made-to-measure furniture storefront with a live pricing engine, parametric SVG dimension preview, instalment calculator, and WhatsApp ordering',
+    },
+    tags: ['React 18', 'TypeScript', 'Vite', 'RTL'],
+    link: 'https://ahmedpaulo77.github.io/Furniture/',
+    color: '#a16207',
+  },
+  {
     title: 'SaaS PRO – Business Platform',
     desc: {
       ar: 'منصة SaaS متكاملة لإدارة الشركات والفواتير والمخزون ونقطة البيع والمهام، بـ7 أدوار و11 قطاع، مع تقارير قابلة للطباعة وتصدير Excel',

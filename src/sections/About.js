@@ -8,7 +8,7 @@ const content = {
     subtitle: 'تعرف علي أكثر',
     greeting: 'مرحباً! أنا أحمد 👋',
     bio1: 'مطور واجهات أمامية شغوف بتحويل الأفكار إلى تجارب ويب جميلة وسلسة. متخصص في React.js وFirebase — ببني أنظمة كاملة مش صفحات بس: منصات SaaS، أنظمة حجوزات، ومواقع شركات وعيادات ومتاجر.',
-    bio2: 'خريج جامعة المستقبل (FUE)، وأعمل كـ Freelancer على منصات Khamsat وMstqel وLinkedIn. عندي 14+ مشروع منشور ومتاح للمعاينة.',
+    bio2: 'خريج جامعة المستقبل (FUE)، وأعمل كـ Freelancer على منصات Khamsat وMstqel وLinkedIn. عندي 20+ مشروع منشور ومتاح للمعاينة.',
     btn: 'تواصل معي',
     info: [
       { label: 'الاسم', value: 'Ahmed Abdelmaqsoud' },
@@ -24,7 +24,7 @@ const content = {
     subtitle: 'Get to know me more',
     greeting: "Hi! I'm Ahmed 👋",
     bio1: 'A passionate frontend developer who loves turning ideas into beautiful web experiences. Specialized in React.js and Firebase — building complete systems, not just pages: SaaS platforms, booking systems, and business, clinic and store websites.',
-    bio2: 'Graduate of Future University in Egypt (FUE), working as a Freelancer on Khamsat, Mstqel and LinkedIn. 14+ shipped projects, all live and clickable.',
+    bio2: 'Graduate of Future University in Egypt (FUE), working as a Freelancer on Khamsat, Mstqel and LinkedIn. 20+ shipped projects, all live and clickable.',
     btn: 'Contact Me',
     info: [
       { label: 'Name', value: 'Ahmed Abdelmaqsoud' },
