@@ -4,15 +4,15 @@ import './Hero.css';
 const content = {
   ar: {
     greeting: 'مرحباً، أنا 👋',
-    titles: ['Front-End Developer', 'React & Firebase Developer', 'UI Developer'],
-    desc: 'مطور واجهات أمامية متخصص في React.js وFirebase، أبني مواقع وتطبيقات ويب احترافية وسريعة وجميلة — من الفكرة للنشر.',
+    titles: ['Full-Stack Developer', 'React & Node.js Developer', 'Front-End Focused Engineer'],
+    desc: 'مطور Full-Stack (تركيز Front-End) متخصص في React.js وTypeScript وNode.js وPostgreSQL/Firebase، أبني منصات SaaS وأنظمة ويب كاملة من الفكرة للنشر.',
     btn1: 'شوف مشاريعي',
     btn2: 'تواصل معي',
   },
   en: {
     greeting: "Hi, I'm 👋",
-    titles: ['Front-End Developer', 'React & Firebase Developer', 'UI Developer'],
-    desc: 'Front-end developer specialized in React.js and Firebase, building professional, fast and beautiful web applications — from idea to deployment.',
+    titles: ['Full-Stack Developer', 'React & Node.js Developer', 'Front-End Focused Engineer'],
+    desc: 'Full-stack developer (front-end focused) working with React.js, TypeScript, Node.js, PostgreSQL & Firebase — building complete SaaS platforms and web systems from idea to production.',
     btn1: 'View Projects',
     btn2: 'Contact Me',
   },

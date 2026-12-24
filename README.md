@@ -1,6 +1,6 @@
 # Ahmed Abdelmaqsoud — Portfolio
 
-Personal portfolio for **Ahmed Abdelmaqsoud (Ahmed Paulo)** — front-end developer specialized in **React.js & Firebase**.
+Personal portfolio for **Ahmed Abdelmaqsoud (Ahmed Paulo)** — **Full-Stack Developer (front-end focused)** working with **React.js, TypeScript, Node.js, PostgreSQL & Firebase**.
 
 Live: https://ahmedpaulo77.github.io/me/
 

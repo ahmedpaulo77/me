@@ -28,8 +28,8 @@ function App() {
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.title =
       lang === 'ar'
-        ? 'أحمد عبدالمقصود | مطور واجهات أمامية (React & Firebase)'
-        : 'Ahmed Abdelmaqsoud | Front-End Developer (React & Firebase)';
+        ? 'أحمد عبدالمقصود | Full-Stack Developer (React · Node.js)'
+        : 'Ahmed Abdelmaqsoud | Full-Stack Developer (React · Node.js)';
   }, [lang]);
 
   // حفظ اللغة عند التغيير
